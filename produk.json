@@ -1,0 +1,16 @@
+[
+    {
+        "nama": "Produk Keren A",
+        "status": "open",
+        "stok": 10,
+        "deskripsi": "Ini adalah deskripsi untuk produk keren A yang sangat bermanfaat.",
+        "harga": 50000
+    },
+    {
+        "nama": "Produk Mantap B",
+        "status": "clos
+        "stok": 0,
+        "deskripsi": "Deskripsi produk B yang saat ini sedang tidak tersedia.",
+        "harga": 75000
+    }
+]
