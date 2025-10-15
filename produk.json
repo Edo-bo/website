@@ -8,7 +8,7 @@
     },
     {
         "nama": "Produk Mantap B",
-        "status": "clos
+        "status": "close",
         "stok": 0,
         "deskripsi": "Deskripsi produk B yang saat ini sedang tidak tersedia.",
         "harga": 75000
